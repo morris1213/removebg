@@ -38,6 +38,17 @@ export default function Home() {
     }
   };
 
+  const handleDownload = () => {
+    if (processedImage) {
+      const a = document.createElement('a');
+      a.href = processedImage;
+      a.download = 'processed-image.png';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+  };
+
   return (
     <div className={styles.container}>
       <main className={styles.main}>
@@ -65,6 +76,9 @@ export default function Home() {
             <div className={styles.imageWrapper}>
               <h2>Processed Image</h2>
               <img src={processedImage} alt="Processed" />
+              <button onClick={handleDownload} className={styles.downloadButton}>
+                Download
+              </button>
             </div>
           )}
         </div>

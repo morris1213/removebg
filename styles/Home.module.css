@@ -1,3 +1,4 @@
+
 .container {
   min-height: 100vh;
   padding: 4rem 1rem;
@@ -108,4 +109,23 @@
   border-radius: 0.5rem;
   margin-bottom: 1rem;
   border: 1px solid rgba(255, 77, 77, 0.2);
+}
+
+.downloadButton {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  background-color: #0070f3;
+  box-shadow: 0 0 20px rgba(0, 112, 243, 0.4);
+  transition: all 0.3s ease;
+}
+
+.downloadButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 112, 243, 0.6);
 }
